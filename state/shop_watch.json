@@ -384,6 +384,18 @@
     },
     "manasource": {
       "products": {
+        "201372": {
+          "name": "予約 ホロライブ OFFICIAL CARD GAME ブースターパック 「グローリー・エコー」 OSR 各1枚 RR・R・UC・C 各4枚ずつセット",
+          "qty": 6
+        },
+        "201371": {
+          "name": "予約 hololive OFFICIAL CARD GAME ブースターパック「グローリー・エコー」 1BOX",
+          "qty": 240
+        },
+        "201370": {
+          "name": "予約 カードファイト!! ヴァンガード スペシャルシリーズ「トリプルドライブブースター Dクライマックス」 1BOX",
+          "qty": 126
+        },
         "201369": {
           "name": "予約 タカラトミー デュエル・マスターズ TCG DM26-RP4 逆札篇 第4弾 邪神vs邪神III 〜ピース・オブ・ジ・アビス〜 1BOX",
           "qty": 45
@@ -409,7 +421,7 @@
           "qty": 48
         }
       },
-      "raw_count": 11
+      "raw_count": 14
     },
     "cardmax": {
       "products": {
@@ -499,11 +511,11 @@
         },
         "228840": {
           "name": "アズールレーン Vol.3RR以下4枚ずつセット",
-          "qty": 5
+          "qty": 4
         },
         "231378": {
           "name": "【簡易版】【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット",
-          "qty": 2
+          "qty": 5
         },
         "231379": {
           "name": "【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット",
@@ -513,13 +525,17 @@
           "name": "新日本プロレス×AEW：Forbidden Door【カートン】",
           "qty": 9
         },
+        "231377": {
+          "name": "【PBS】お兄ちゃんはおしまい！N(ノーマル)4枚ずつセット",
+          "qty": 3
+        },
         "231375": {
           "name": "【簡易版】魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット",
           "qty": 4
         },
         "231376": {
           "name": "魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット",
-          "qty": 1
+          "qty": 2
         },
         "231374": {
           "name": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance【カートン】",
@@ -531,22 +547,21 @@
         },
         "234010": {
           "name": "MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット",
-          "qty": 2
+          "qty": 5
         },
         "234009": {
           "name": "MyGO!!!!! × Ave Mujica Vol.2【カートン】",
           "qty": 13
         }
       },
-      "raw_count": 25
+      "raw_count": 22
     },
     "clabo": {
       "products": {
         "421983": "【予約】[新品ボックス]ヴァイスシュヴァルツ ブースターパック 『MyGO!!!!! × Ave Mujica Vol.2』(1BOX=10パック) [2702/26]",
-        "415275": "【予約】[新品ボックス]ヴァイスシュヴァルツ プレミアムブースター 『お兄ちゃんはおしまい！』(1BOX=6パック) [2701/22]",
         "412836": "【予約】[新品ボックス]ヴァイスシュヴァルツ ブースターパック 『新日本プロレス×AEW：Forbidden Door』(1BOX=10パック) [2701/15]"
       },
-      "raw_count": 3
+      "raw_count": 2
     },
     "fukufuku_deck": {
       "products": {},
@@ -554,6 +569,14 @@
     },
     "torecolo_deck": {
       "products": {
+        "DECK-WSTHP02": {
+          "name": "【ヴァイス】デッキ販売 東方 ８枝",
+          "qty": 2
+        },
+        "DECK-WSANM": {
+          "name": "【ヴァイス】デッキ販売 anemoi6枝2魂",
+          "qty": 2
+        },
         "DECK-WSLNJ004": {
           "name": "【ヴァイス】デッキ販売 虹ヶ咲 扉枝",
           "qty": 1
