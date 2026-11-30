@@ -1,12 +1,12 @@
 # 追蹤商品清單
 
-**合計 146 件**，已知在庫共 1053 件
+**合計 146 件**，已知在庫共 1049 件
 
 > 由 GitHub Actions 自動更新；內容隨追蹤商品變動而變。
 
-## square-bushiroad 668（每天）— 7 件、在庫共 128
+## square-bushiroad 668（每天）— 7 件、在庫共 124
 
-- [【予約商品・全額前金制】【2/26(金)発売】ヴァイスシュヴァルツ MyGO!!!!! × Ave Mujica Vol.2(1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/116145) — 在庫 21
+- [【予約商品・全額前金制】【2/26(金)発売】ヴァイスシュヴァルツ MyGO!!!!! × Ave Mujica Vol.2(1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/116145) — 在庫 17
 - [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス×AEW：Forbidden Door (1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/113104) — 在庫 47
 - [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス×AEW：Forbidden Door (1カートン・12BOX入)(1BOXあたり3700円)(新品商品)](https://www.square-bushiroad.com/product/113105) — 在庫 6
 - [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス：Forbidden Doorトライアルデッキ(1個)(新品商品)](https://www.square-bushiroad.com/product/113106) — 在庫 25
