@@ -387,13 +387,9 @@
           "name": "予約 hololive OFFICIAL CARD GAME ブースターパック「グローリー・エコー」 1BOX",
           "qty": 240
         },
-        "201370": {
-          "name": "予約 カードファイト!! ヴァンガード スペシャルシリーズ「トリプルドライブブースター Dクライマックス」 1BOX",
-          "qty": 69
-        },
         "201369": {
           "name": "予約 タカラトミー デュエル・マスターズ TCG DM26-RP4 逆札篇 第4弾 邪神vs邪神III 〜ピース・オブ・ジ・アビス〜 1BOX",
-          "qty": 33
+          "qty": 21
         },
         "200937": {
           "name": "予約 魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance 1BOX",
@@ -420,12 +416,6 @@
     },
     "cardmax": {
       "products": {
-        "000000235960": {
-          "name": "ブースターパック Persona 30th Anniversary BOX【ヴァイスシュヴァルツ】",
-          "prices": [
-            4400
-          ]
-        },
         "000000193811": {
           "name": "トライアルデッキ きんいろモザイク 15th Anniversary BOX【ヴァイスシュヴァルツ】",
           "prices": [
@@ -492,13 +482,9 @@
     },
     "gurapan": {
       "products": {
-        "214729": {
-          "name": "【予約販売】【再販】ブースターパック東方Project【カートン】",
-          "qty": 12
-        },
         "214730": {
           "name": "【トライアルデッキ】東方Project【カートン】",
-          "qty": 2
+          "qty": 1
         },
         "228839": {
           "name": "【簡易版】アズールレーン Vol.3RR以下4枚ずつセット",
@@ -506,7 +492,7 @@
         },
         "228840": {
           "name": "アズールレーン Vol.3RR以下4枚ずつセット",
-          "qty": 4
+          "qty": 3
         },
         "231378": {
           "name": "【簡易版】【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット",
@@ -514,15 +500,11 @@
         },
         "231379": {
           "name": "【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット",
-          "qty": 4
+          "qty": 3
         },
         "230475": {
           "name": "新日本プロレス×AEW：Forbidden Door【カートン】",
           "qty": 9
-        },
-        "231377": {
-          "name": "【PBS】お兄ちゃんはおしまい！N(ノーマル)4枚ずつセット",
-          "qty": 2
         },
         "231375": {
           "name": "【簡易版】魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット",
@@ -538,7 +520,7 @@
         },
         "234011": {
           "name": "【簡易版】MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット",
-          "qty": 4
+          "qty": 3
         },
         "234010": {
           "name": "MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット",
