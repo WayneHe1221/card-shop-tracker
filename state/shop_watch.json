@@ -8,7 +8,7 @@
         },
         "112102": {
           "name": "ヴァイスシュヴァルツ Persona 30th Anniversary (1カートン・12BOX入)(1BOXあたり4400円)[新品商品]",
-          "qty": 2
+          "qty": 1
         },
         "110898": {
           "name": "ヴァイスシュヴァルツ ガールズ＆パンツァー (1BOX・10パック入)[新品商品]",
@@ -410,9 +410,13 @@
         "150019": {
           "name": "予約 「Lycee Overture Ver.シルキーズプラス1.0」ブースターパック 1BOX(20パック）",
           "qty": 48
+        },
+        "192705": {
+          "name": "予約 ヴァイスシュヴァルツ ブースターパック MyGO！！！！！ × Ave Mujica Vol.2 1BOX",
+          "qty": 84
         }
       },
-      "raw_count": 14
+      "raw_count": 15
     },
     "cardmax": {
       "products": {
@@ -482,6 +486,10 @@
     },
     "gurapan": {
       "products": {
+        "214729": {
+          "name": "【再販】ブースターパック東方Project【カートン】",
+          "qty": 13
+        },
         "214730": {
           "name": "【トライアルデッキ】東方Project【カートン】",
           "qty": 1
@@ -492,11 +500,11 @@
         },
         "228840": {
           "name": "アズールレーン Vol.3RR以下4枚ずつセット",
-          "qty": 3
+          "qty": 5
         },
         "231378": {
           "name": "【簡易版】【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット",
-          "qty": 5
+          "qty": 4
         },
         "231379": {
           "name": "【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット",
@@ -505,6 +513,10 @@
         "230475": {
           "name": "新日本プロレス×AEW：Forbidden Door【カートン】",
           "qty": 9
+        },
+        "231377": {
+          "name": "【PBS】お兄ちゃんはおしまい！N(ノーマル)4枚ずつセット",
+          "qty": 3
         },
         "231375": {
           "name": "【簡易版】魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット",
@@ -516,11 +528,11 @@
         },
         "231374": {
           "name": "魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance【カートン】",
-          "qty": 3
+          "qty": 2
         },
         "234011": {
           "name": "【簡易版】MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット",
-          "qty": 3
+          "qty": 2
         },
         "234010": {
           "name": "MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット",
