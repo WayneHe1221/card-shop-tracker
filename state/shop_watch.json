@@ -6,6 +6,10 @@
           "name": "ヴァイスシュヴァルツ Persona 30th Anniversary (1BOX・10パック入)[新品商品]",
           "qty": 20
         },
+        "112102": {
+          "name": "ヴァイスシュヴァルツ Persona 30th Anniversary (1カートン・12BOX入)(1BOXあたり4400円)[新品商品]",
+          "qty": 7
+        },
         "110898": {
           "name": "ヴァイスシュヴァルツ ガールズ＆パンツァー (1BOX・10パック入)[新品商品]",
           "qty": 4
@@ -401,7 +405,7 @@
         },
         "199684": {
           "name": "予約 スタートダッシュデッキ 第11弾「ロックマンエグゼ」（SD11）",
-          "qty": 21
+          "qty": 20
         },
         "198506": {
           "name": "予約 タカラトミー 名探偵コナン TCG CT-EXP01 Case-EX 01 PREMIUM MYSTERY BEST 1BOX",
@@ -416,7 +420,7 @@
           "qty": 84
         }
       },
-      "raw_count": 16
+      "raw_count": 15
     },
     "cardmax": {
       "products": {
@@ -508,7 +512,7 @@
         },
         "231379": {
           "name": "【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット",
-          "qty": 4
+          "qty": 3
         },
         "230475": {
           "name": "新日本プロレス×AEW：Forbidden Door【カートン】",
