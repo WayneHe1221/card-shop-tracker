@@ -383,21 +383,29 @@
           "name": "予約 hololive OFFICIAL CARD GAME ブースターパック「グローリー・エコー」 1BOX",
           "qty": 240
         },
+        "201369": {
+          "name": "予約 タカラトミー デュエル・マスターズ TCG DM26-RP4 逆札篇 第4弾 邪神vs邪神III 〜ピース・オブ・ジ・アビス〜 1BOX",
+          "qty": 60
+        },
         "200937": {
           "name": "予約 魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance 1BOX",
-          "qty": 20
+          "qty": 18
         },
         "200935": {
           "name": "予約 ヴァイスシュヴァルツ プレミアムブースター お兄ちゃんはおしまい！ 1BOX",
-          "qty": 73
+          "qty": 33
         },
         "199685": {
           "name": "予約 EXパック第54弾「ロックマンX ロックマンエグゼ 流星のロックマン」（E54）1BOX",
-          "qty": 31
+          "qty": 19
         },
         "199684": {
           "name": "予約 スタートダッシュデッキ 第11弾「ロックマンエグゼ」（SD11）",
           "qty": 21
+        },
+        "198506": {
+          "name": "予約 タカラトミー 名探偵コナン TCG CT-EXP01 Case-EX 01 PREMIUM MYSTERY BEST 1BOX",
+          "qty": 27
         },
         "150019": {
           "name": "予約 「Lycee Overture Ver.シルキーズプラス1.0」ブースターパック 1BOX(20パック）",
@@ -408,7 +416,7 @@
           "qty": 84
         }
       },
-      "raw_count": 15
+      "raw_count": 16
     },
     "cardmax": {
       "products": {
@@ -478,17 +486,13 @@
     },
     "gurapan": {
       "products": {
-        "214729": {
-          "name": "【再販】ブースターパック東方Project【カートン】",
-          "qty": 13
-        },
         "214730": {
           "name": "【トライアルデッキ】東方Project【カートン】",
           "qty": 1
         },
         "228838": {
           "name": "超かぐや姫！N(ノーマル)4枚ずつセット",
-          "qty": 4
+          "qty": 8
         },
         "228839": {
           "name": "【簡易版】アズールレーン Vol.3RR以下4枚ずつセット",
@@ -504,7 +508,7 @@
         },
         "231379": {
           "name": "【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット",
-          "qty": 1
+          "qty": 4
         },
         "230475": {
           "name": "新日本プロレス×AEW：Forbidden Door【カートン】",
@@ -512,7 +516,7 @@
         },
         "231377": {
           "name": "【PBS】お兄ちゃんはおしまい！N(ノーマル)4枚ずつセット",
-          "qty": 3
+          "qty": 2
         },
         "231375": {
           "name": "【簡易版】魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット",
@@ -532,7 +536,7 @@
         },
         "234009": {
           "name": "MyGO!!!!! × Ave Mujica Vol.2【カートン】",
-          "qty": 12
+          "qty": 13
         }
       },
       "raw_count": 22
