@@ -46,6 +46,14 @@
           "name": "ヴァイスシュヴァルツ anemoi (1カートン・12BOX入)(1BOXあたり4000円)[新品商品]",
           "qty": 7
         },
+        "100368": {
+          "name": "【再販仕様】ヴァイスシュヴァルツ 東方Project 〜 Black and White Lotus Land. (1BOX・10パック入)[新品商品]",
+          "qty": 21
+        },
+        "100369": {
+          "name": "【再販仕様】ヴァイスシュヴァルツ 東方Project 〜 Black and White Lotus Land. (1カートン・12BOX入)(1BOXあたり4400円)[新品商品]",
+          "qty": 4
+        },
         "100370": {
           "name": "ヴァイスシュヴァルツ 東方Project 〜 Black and White Lotus Land. トライアルデッキ(1個)[新品商品]",
           "qty": 10
@@ -374,7 +382,16 @@
       "raw_count": 481
     },
     "torecolo": {
-      "products": {},
+      "products": {
+        "4573616016582": {
+          "name": "【カートン予約新品販売】ブースター「MyGO!!!!!×Ave Mujica Vol.2」",
+          "qty": 2
+        },
+        "4573616015936": {
+          "name": "【カートン予約新品販売】ブースター「魔法少女ﾘﾘｶﾙなのは EXCEEDS Gun Blaze Vengeance」",
+          "qty": 1
+        }
+      },
       "raw_count": 2
     },
     "manasource": {
@@ -401,7 +418,7 @@
         },
         "200935": {
           "name": "予約 ヴァイスシュヴァルツ プレミアムブースター お兄ちゃんはおしまい！ 1BOX",
-          "qty": 25
+          "qty": 21
         },
         "199685": {
           "name": "予約 EXパック第54弾「ロックマンX ロックマンエグゼ 流星のロックマン」（E54）1BOX",
@@ -500,7 +517,7 @@
         },
         "228838": {
           "name": "超かぐや姫！N(ノーマル)4枚ずつセット",
-          "qty": 6
+          "qty": 5
         },
         "228839": {
           "name": "【簡易版】アズールレーン Vol.3RR以下4枚ずつセット",
@@ -536,7 +553,7 @@
         },
         "234011": {
           "name": "【簡易版】MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット",
-          "qty": 5
+          "qty": 4
         },
         "234010": {
           "name": "MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット",
@@ -545,9 +562,17 @@
         "234009": {
           "name": "MyGO!!!!! × Ave Mujica Vol.2【カートン】",
           "qty": 11
+        },
+        "235402": {
+          "name": "【簡易版】【TD付】楽園追放RR以下4枚ずつセット",
+          "qty": 4
+        },
+        "235403": {
+          "name": "【TD付】楽園追放RR以下4枚ずつセット",
+          "qty": 5
         }
       },
-      "raw_count": 22
+      "raw_count": 26
     },
     "clabo": {
       "products": {
@@ -588,6 +613,10 @@
     },
     "clabo_deck": {
       "products": {
+        "426240": {
+          "name": "【WS】《赤緑》神様になった日 扉+2 デッキ",
+          "qty": 1
+        },
         "423362": {
           "name": "【WS】《赤緑》五等分の花嫁 8扉 デッキ",
           "qty": 1
@@ -597,7 +626,7 @@
           "qty": 1
         }
       },
-      "raw_count": 2
+      "raw_count": 3
     },
     "hobbystation_deck": {
       "products": {
