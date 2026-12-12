@@ -1,6 +1,6 @@
 # 追蹤商品清單
 
-**合計 161 件**，已知在庫共 1423 件
+**合計 158 件**，已知在庫共 1406 件
 
 > 由 GitHub Actions 自動更新；內容隨追蹤商品變動而變。
 
@@ -26,33 +26,31 @@
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『MyGO!!!!! × Ave Mujica Vol.2』(1BOX=10パック) (2702/26)](https://www.c-labo-online.jp/product/421983)
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『新日本プロレス×AEW：Forbidden Door』(1BOX=10パック) (2701/15)](https://www.c-labo-online.jp/product/412836)
 
-## gurapan 1081（每天）— 20 件、在庫共 101
+## gurapan 1081（每天）— 18 件、在庫共 88
 
 - [【トライアルデッキ】東方Project【カートン】](https://gurapan.jp/products/detail/214730) — 在庫 1
-- [超かぐや姫！N(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/228838) — 在庫 8
+- [超かぐや姫！N(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/228838) — 在庫 5
 - [【簡易版】アズールレーン Vol.3RR以下4枚ずつセット](https://gurapan.jp/products/detail/228839) — 在庫 5
 - [アズールレーン Vol.3RR以下4枚ずつセット](https://gurapan.jp/products/detail/228840) — 在庫 5
 - [【簡易版】【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット](https://gurapan.jp/products/detail/231378) — 在庫 4
 - [【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット](https://gurapan.jp/products/detail/231379) — 在庫 3
 - [新日本プロレス×AEW：Forbidden Door【カートン】](https://gurapan.jp/products/detail/230475) — 在庫 13
-- [【PBS】お兄ちゃんはおしまい！N(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/231377) — 在庫 3
+- [【PBS】お兄ちゃんはおしまい！N(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/231377) — 在庫 1
 - [【簡易版】魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット](https://gurapan.jp/products/detail/231375) — 在庫 5
 - [魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット](https://gurapan.jp/products/detail/231376) — 在庫 4
-- [【簡易版】魔法少女ノ魔女裁判RR以下4枚ずつセット](https://gurapan.jp/products/detail/234008) — 在庫 3
-- [魔法少女ノ魔女裁判RR以下4枚ずつセット](https://gurapan.jp/products/detail/234007) — 在庫 3
 - [【簡易版】MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234011) — 在庫 4
 - [MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234010) — 在庫 5
 - [MyGO!!!!! × Ave Mujica Vol.2【カートン】](https://gurapan.jp/products/detail/234009) — 在庫 10
-- [あおぎり高校vol.2【カートン】](https://gurapan.jp/products/detail/235400) — 在庫 9
-- [【簡易版】【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235402) — 在庫 2
-- [【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235403) — 在庫 2
-- [【PBS】NEEDY GIRL OVERDOSEN(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/235533) — 在庫 7
+- [あおぎり高校vol.2【カートン】](https://gurapan.jp/products/detail/235400) — 在庫 7
+- [【簡易版】【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235402) — 在庫 3
+- [【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235403) — 在庫 3
+- [【PBS】NEEDY GIRL OVERDOSEN(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/235533) — 在庫 5
 - [【PBS】NEEDY GIRL OVERDOSE【カートン】](https://gurapan.jp/products/detail/235532) — 在庫 5
 
-## manasource 2268（每天）— 12 件、在庫共 581
+## manasource 2268（每天）— 12 件、在庫共 578
 
-- [予約 ホロライブ OFFICIAL CARD GAME ブースターパック 「グローリー・エコー」 OSR 各1枚 RR・R・UC・C 各4枚ずつセット](https://www.manasource.net/product/201372) — 在庫 5
-- [予約 hololive OFFICIAL CARD GAME ブースターパック「グローリー・エコー」 1BOX](https://www.manasource.net/product/201371) — 在庫 240
+- [予約 ホロライブ OFFICIAL CARD GAME ブースターパック 「グローリー・エコー」 OSR 各1枚 RR・R・UC・C 各4枚ずつセット](https://www.manasource.net/product/201372) — 在庫 4
+- [予約 hololive OFFICIAL CARD GAME ブースターパック「グローリー・エコー」 1BOX](https://www.manasource.net/product/201371) — 在庫 238
 - [予約 タカラトミー デュエル・マスターズ TCG DM26-RP4 逆札篇 第4弾 邪神vs邪神III 〜ピース・オブ・ジ・アビス〜 1BOX](https://www.manasource.net/product/201369) — 在庫 42
 - [予約 魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance 1BOX](https://www.manasource.net/product/200937) — 在庫 6
 - [予約 ヴァイスシュヴァルツロゼ ブースターパック ネコぱら セカイコネクト/ラブプロジェクト 1BOX](https://www.manasource.net/product/200936) — 在庫 60
@@ -174,9 +172,8 @@
 
 ### 福福トレカ WSデッキ販売（每天）— 0 件
 
-### torecolo WSデッキ販売（每天）— 5 件、在庫共 5
+### torecolo WSデッキ販売（每天）— 4 件、在庫共 4
 
-- [【ヴァイス】デッキ販売 東方 ８枝](https://www.torecolo.jp/shop/g/gDECK-WSTHP02/) — 在庫 1
 - [【ヴァイス】デッキ販売 anemoi6枝2魂](https://www.torecolo.jp/shop/g/gDECK-WSANM/) — 在庫 1
 - [【ヴァイス】デッキ販売 虹ヶ咲 扉枝](https://www.torecolo.jp/shop/g/gDECK-WSLNJ004/) — 在庫 1
 - [【ヴァイス】デッキ販売 虹ヶ咲 ８電源（せつ菜）](https://www.torecolo.jp/shop/g/gDECK-WSLNJ003/) — 在庫 1
