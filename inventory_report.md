@@ -1,13 +1,13 @@
 # 追蹤商品清單
 
-**合計 158 件**，已知在庫共 1406 件
+**合計 158 件**，已知在庫共 1387 件
 
 > 由 GitHub Actions 自動更新；內容隨追蹤商品變動而變。
 
-## square-bushiroad 668（每天）— 9 件、在庫共 163
+## square-bushiroad 668（每天）— 9 件、在庫共 155
 
-- [【予約商品・全額前金制】【3/12(金)発売】ヴァイスシュヴァルツ あおぎり高校 Vol.2(1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/116541) — 在庫 40
-- [【予約商品・全額前金制】【3/12(金)発売】ヴァイスシュヴァルツ あおぎり高校 Vol.2(1カートン・12BOX入)(1BOXあたり4000円)(新品商品)](https://www.square-bushiroad.com/product/116542) — 在庫 11
+- [【予約商品・全額前金制】【3/12(金)発売】ヴァイスシュヴァルツ あおぎり高校 Vol.2(1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/116541) — 在庫 35
+- [【予約商品・全額前金制】【3/12(金)発売】ヴァイスシュヴァルツ あおぎり高校 Vol.2(1カートン・12BOX入)(1BOXあたり4000円)(新品商品)](https://www.square-bushiroad.com/product/116542) — 在庫 8
 - [【予約商品・全額前金制】【2/26(金)発売】ヴァイスシュヴァルツ MyGO!!!!! × Ave Mujica Vol.2(1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/116145) — 在庫 14
 - [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス×AEW：Forbidden Door (1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/113104) — 在庫 47
 - [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス×AEW：Forbidden Door (1カートン・12BOX入)(1BOXあたり3700円)(新品商品)](https://www.square-bushiroad.com/product/113105) — 在庫 5
@@ -26,7 +26,7 @@
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『MyGO!!!!! × Ave Mujica Vol.2』(1BOX=10パック) (2702/26)](https://www.c-labo-online.jp/product/421983)
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『新日本プロレス×AEW：Forbidden Door』(1BOX=10パック) (2701/15)](https://www.c-labo-online.jp/product/412836)
 
-## gurapan 1081（每天）— 18 件、在庫共 88
+## gurapan 1081（每天）— 18 件、在庫共 87
 
 - [【トライアルデッキ】東方Project【カートン】](https://gurapan.jp/products/detail/214730) — 在庫 1
 - [超かぐや姫！N(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/228838) — 在庫 5
@@ -38,7 +38,7 @@
 - [【PBS】お兄ちゃんはおしまい！N(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/231377) — 在庫 1
 - [【簡易版】魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット](https://gurapan.jp/products/detail/231375) — 在庫 5
 - [魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット](https://gurapan.jp/products/detail/231376) — 在庫 4
-- [【簡易版】MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234011) — 在庫 4
+- [【簡易版】MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234011) — 在庫 3
 - [MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234010) — 在庫 5
 - [MyGO!!!!! × Ave Mujica Vol.2【カートン】](https://gurapan.jp/products/detail/234009) — 在庫 10
 - [あおぎり高校vol.2【カートン】](https://gurapan.jp/products/detail/235400) — 在庫 7
@@ -47,12 +47,12 @@
 - [【PBS】NEEDY GIRL OVERDOSEN(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/235533) — 在庫 5
 - [【PBS】NEEDY GIRL OVERDOSE【カートン】](https://gurapan.jp/products/detail/235532) — 在庫 5
 
-## manasource 2268（每天）— 12 件、在庫共 578
+## manasource 2268（每天）— 12 件、在庫共 568
 
 - [予約 ホロライブ OFFICIAL CARD GAME ブースターパック 「グローリー・エコー」 OSR 各1枚 RR・R・UC・C 各4枚ずつセット](https://www.manasource.net/product/201372) — 在庫 4
 - [予約 hololive OFFICIAL CARD GAME ブースターパック「グローリー・エコー」 1BOX](https://www.manasource.net/product/201371) — 在庫 238
-- [予約 タカラトミー デュエル・マスターズ TCG DM26-RP4 逆札篇 第4弾 邪神vs邪神III 〜ピース・オブ・ジ・アビス〜 1BOX](https://www.manasource.net/product/201369) — 在庫 42
-- [予約 魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance 1BOX](https://www.manasource.net/product/200937) — 在庫 6
+- [予約 タカラトミー デュエル・マスターズ TCG DM26-RP4 逆札篇 第4弾 邪神vs邪神III 〜ピース・オブ・ジ・アビス〜 1BOX](https://www.manasource.net/product/201369) — 在庫 36
+- [予約 魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance 1BOX](https://www.manasource.net/product/200937) — 在庫 2
 - [予約 ヴァイスシュヴァルツロゼ ブースターパック ネコぱら セカイコネクト/ラブプロジェクト 1BOX](https://www.manasource.net/product/200936) — 在庫 60
 - [予約 ヴァイスシュヴァルツ プレミアムブースター お兄ちゃんはおしまい！ 1BOX](https://www.manasource.net/product/200935) — 在庫 21
 - [予約 EXパック第54弾「ロックマンX ロックマンエグゼ 流星のロックマン」（E54）1BOX](https://www.manasource.net/product/199685) — 在庫 17
