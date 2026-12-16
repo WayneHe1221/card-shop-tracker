@@ -376,13 +376,13 @@
           "qty": 14
         }
       },
-      "raw_count": 2
+      "raw_count": 4
     },
     "manasource": {
       "products": {
         "201371": {
           "name": "予約 hololive OFFICIAL CARD GAME ブースターパック「グローリー・エコー」 1BOX",
-          "qty": 48
+          "qty": 36
         },
         "200936": {
           "name": "予約 ヴァイスシュヴァルツロゼ ブースターパック ネコぱら セカイコネクト/ラブプロジェクト 1BOX",
@@ -495,7 +495,7 @@
         },
         "228839": {
           "name": "【簡易版】アズールレーン Vol.3RR以下4枚ずつセット",
-          "qty": 5
+          "qty": 3
         },
         "228840": {
           "name": "アズールレーン Vol.3RR以下4枚ずつセット",
@@ -554,7 +554,7 @@
           "qty": 5
         }
       },
-      "raw_count": 27
+      "raw_count": 28
     },
     "clabo": {
       "products": {
