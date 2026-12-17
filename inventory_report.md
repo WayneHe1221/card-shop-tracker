@@ -1,19 +1,19 @@
 # 追蹤商品清單
 
-**合計 154 件**，已知在庫共 1129 件
+**合計 153 件**，已知在庫共 1116 件
 
 > 由 GitHub Actions 自動更新；內容隨追蹤商品變動而變。
 
-## square-bushiroad 668（每天）— 9 件、在庫共 143
+## square-bushiroad 668（每天）— 9 件、在庫共 135
 
-- [【予約商品・全額前金制】【3/12(金)発売】ヴァイスシュヴァルツ あおぎり高校 Vol.2(1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/116541) — 在庫 35
+- [【予約商品・全額前金制】【3/12(金)発売】ヴァイスシュヴァルツ あおぎり高校 Vol.2(1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/116541) — 在庫 32
 - [【予約商品・全額前金制】【3/12(金)発売】ヴァイスシュヴァルツ あおぎり高校 Vol.2(1カートン・12BOX入)(1BOXあたり4000円)(新品商品)](https://www.square-bushiroad.com/product/116542) — 在庫 1
 - [【予約商品・全額前金制】【2/26(金)発売】ヴァイスシュヴァルツ MyGO!!!!! × Ave Mujica Vol.2(1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/116145) — 在庫 14
 - [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス×AEW：Forbidden Door (1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/113104) — 在庫 47
-- [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス×AEW：Forbidden Door (1カートン・12BOX入)(1BOXあたり3700円)(新品商品)](https://www.square-bushiroad.com/product/113105) — 在庫 4
-- [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス：Forbidden Doorトライアルデッキ(1個)(新品商品)](https://www.square-bushiroad.com/product/113106) — 在庫 19
+- [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス×AEW：Forbidden Door (1カートン・12BOX入)(1BOXあたり3700円)(新品商品)](https://www.square-bushiroad.com/product/113105) — 在庫 3
+- [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス：Forbidden Doorトライアルデッキ(1個)(新品商品)](https://www.square-bushiroad.com/product/113106) — 在庫 17
 - [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ 新日本プロレス：Forbidden Doorトライアルデッキ(1カートン・32個入)(1個あたり1500円)(新品商品)](https://www.square-bushiroad.com/product/113107) — 在庫 2
-- [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ AEW：Forbidden Doorトライアルデッキ(1個)(新品商品)](https://www.square-bushiroad.com/product/113108) — 在庫 19
+- [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ AEW：Forbidden Doorトライアルデッキ(1個)(新品商品)](https://www.square-bushiroad.com/product/113108) — 在庫 17
 - [【予約商品・全額前金制】【1/15(金)発売】ヴァイスシュヴァルツ AEW：Forbidden Doorトライアルデッキ(1カートン・32個入)(1個あたり1500円)(新品商品)](https://www.square-bushiroad.com/product/113109) — 在庫 2
 
 ## torecolo ヴァイス新品（每天）— 1 件、在庫共 14
@@ -26,7 +26,7 @@
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『MyGO!!!!! × Ave Mujica Vol.2』(1BOX=10パック) (2702/26)](https://www.c-labo-online.jp/product/421983)
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『新日本プロレス×AEW：Forbidden Door』(1BOX=10パック) (2701/15)](https://www.c-labo-online.jp/product/412836)
 
-## gurapan 1081（每天）— 17 件、在庫共 76
+## gurapan 1081（每天）— 17 件、在庫共 75
 
 - [【再販】ブースターパック東方Project【カートン】](https://gurapan.jp/products/detail/214729) — 在庫 6
 - [【トライアルデッキ】東方Project【カートン】](https://gurapan.jp/products/detail/214730) — 在庫 1
@@ -40,13 +40,13 @@
 - [【簡易版】MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234011) — 在庫 3
 - [MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234010) — 在庫 5
 - [MyGO!!!!! × Ave Mujica Vol.2【カートン】](https://gurapan.jp/products/detail/234009) — 在庫 10
-- [あおぎり高校vol.2【カートン】](https://gurapan.jp/products/detail/235400) — 在庫 4
+- [あおぎり高校vol.2【カートン】](https://gurapan.jp/products/detail/235400) — 在庫 3
 - [【簡易版】【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235402) — 在庫 3
 - [【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235403) — 在庫 2
 - [【PBS】NEEDY GIRL OVERDOSEN(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/235533) — 在庫 5
 - [【PBS】NEEDY GIRL OVERDOSE【カートン】](https://gurapan.jp/products/detail/235532) — 在庫 5
 
-## manasource 2268（每天）— 10 件、在庫共 319
+## manasource 2268（每天）— 10 件、在庫共 318
 
 - [予約 hololive OFFICIAL CARD GAME ブースターパック「グローリー・エコー」 1BOX](https://www.manasource.net/product/201371) — 在庫 36
 - [予約 ヴァイスシュヴァルツロゼ ブースターパック ネコぱら セカイコネクト/ラブプロジェクト 1BOX](https://www.manasource.net/product/200936) — 在庫 20
@@ -54,7 +54,7 @@
 - [予約 EXパック第54弾「ロックマンX ロックマンエグゼ 流星のロックマン」（E54）1BOX](https://www.manasource.net/product/199685) — 在庫 5
 - [予約 スタートダッシュデッキ 第11弾「ロックマンエグゼ」（SD11）](https://www.manasource.net/product/199684) — 在庫 18
 - [予約 タカラトミー 名探偵コナン TCG CT-EXP01 Case-EX 01 PREMIUM MYSTERY BEST 1BOX](https://www.manasource.net/product/198506) — 在庫 27
-- [予約 Z/X -Zillions of enemy X- ラスティニー・レクイエム（IG18） 1カートン(12BOX）カートンで購入がお得！？](https://www.manasource.net/product/196912) — 在庫 12
+- [予約 Z/X -Zillions of enemy X- ラスティニー・レクイエム（IG18） 1カートン(12BOX）カートンで購入がお得！？](https://www.manasource.net/product/196912) — 在庫 11
 - [予約 「Lycee Overture Ver.シルキーズプラス1.0」ブースターパック 1BOX(20パック）](https://www.manasource.net/product/150019) — 在庫 48
 - [予約 ヴァイスシュヴァルツ ブースターパック MyGO！！！！！ × Ave Mujica Vol.2 1BOX](https://www.manasource.net/product/192705) — 在庫 84
 - [予約 五等分の花嫁 カードゲーム ブースターパック vol.9 五等分の花嫁 1BOX(12パック)](https://www.manasource.net/product/153147) — 在庫 48
@@ -71,7 +71,7 @@
 - [ブースターパック あやかしトライアングル BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000114082/)
 - [ブースターパック 幻日のヨハネ -SUNSHINE in the MIRROR- BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000114074/)
 
-## square-bushiroad 284（每天）— 91 件、在庫共 563
+## square-bushiroad 284（每天）— 90 件、在庫共 560
 
 - [ヴァイスシュヴァルツ Persona 30th Anniversary (1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/112101) — 在庫 15
 - [ヴァイスシュヴァルツ Persona 30th Anniversary (1カートン・12BOX入)(1BOXあたり4400円)(新品商品)](https://www.square-bushiroad.com/product/112102) — 在庫 7
@@ -93,7 +93,6 @@
 - [★SALE★ヴァイスシュヴァルツ D.C. Re:tune 〜ダ・カーポ〜 リチューン(1カートン・24BOX入)(1BOXあたり4500円)(新品商品)](https://www.square-bushiroad.com/product/96348) — 在庫 3
 - [ヴァイスシュヴァルツ 『テイルズ オブ』シリーズ トライアルデッキ(1個)(新品商品)](https://www.square-bushiroad.com/product/91309) — 在庫 2
 - [ヴァイスシュヴァルツ プロジェクトセカイ カラフルステージ！ feat. 初音ミク Vol.3(1BOX・12パック入)(新品商品)](https://www.square-bushiroad.com/product/91779) — 在庫 3
-- [★SALE★ヴァイスシュヴァルツ プロジェクトセカイ カラフルステージ！ feat. 初音ミク Vol.3(1カートン・24BOX入)(1BOXあたり4500円)(新品商品)](https://www.square-bushiroad.com/product/91780) — 在庫 3
 - [ヴァイスシュヴァルツ きんいろモザイク 15th Anniversary トライアルデッキ(1個)(新品商品)](https://www.square-bushiroad.com/product/89773) — 在庫 8
 - [ヴァイスシュヴァルツ きんいろモザイク 15th Anniversary トライアルデッキ(1カートン・48個入)(1個あたり1650円)(新品商品)](https://www.square-bushiroad.com/product/89774) — 在庫 1
 - [ヴァイスシュヴァルツ きんいろモザイク 15th Anniversary(1BOX・12パック入)(新品商品)](https://www.square-bushiroad.com/product/89775) — 在庫 20
