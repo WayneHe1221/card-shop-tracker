@@ -1,6 +1,6 @@
 # 追蹤商品清單
 
-**合計 150 件**，已知在庫共 1049 件
+**合計 151 件**，已知在庫共 1057 件
 
 > 由 GitHub Actions 自動更新；內容隨追蹤商品變動而變。
 
@@ -25,12 +25,13 @@
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『MyGO!!!!! × Ave Mujica Vol.2』(1BOX=10パック) (2702/26)](https://www.c-labo-online.jp/product/421983)
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『新日本プロレス×AEW：Forbidden Door』(1BOX=10パック) (2701/15)](https://www.c-labo-online.jp/product/412836)
 
-## gurapan 1081（每天）— 17 件、在庫共 71
+## gurapan 1081（每天）— 18 件、在庫共 79
 
 - [【再販】ブースターパック東方Project【カートン】](https://gurapan.jp/products/detail/214729) — 在庫 6
 - [【トライアルデッキ】東方Project【カートン】](https://gurapan.jp/products/detail/214730) — 在庫 1
 - [【説明必読】超かぐや姫！パラレル(PRR・PRR+)4枚ずつセット](https://gurapan.jp/products/detail/235886) — 在庫 1
-- [【簡易版】アズールレーン Vol.3RR以下4枚ずつセット](https://gurapan.jp/products/detail/228839) — 在庫 1
+- [【簡易版】アズールレーン Vol.3RR以下4枚ずつセット](https://gurapan.jp/products/detail/228839) — 在庫 5
+- [アズールレーン Vol.3RR以下4枚ずつセット](https://gurapan.jp/products/detail/228840) — 在庫 5
 - [【簡易版】【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット](https://gurapan.jp/products/detail/231378) — 在庫 4
 - [【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット](https://gurapan.jp/products/detail/231379) — 在庫 3
 - [新日本プロレス×AEW：Forbidden Door【カートン】](https://gurapan.jp/products/detail/230475) — 在庫 13
@@ -40,7 +41,7 @@
 - [MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234010) — 在庫 5
 - [MyGO!!!!! × Ave Mujica Vol.2【カートン】](https://gurapan.jp/products/detail/234009) — 在庫 10
 - [あおぎり高校vol.2【カートン】](https://gurapan.jp/products/detail/235400) — 在庫 3
-- [【簡易版】【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235402) — 在庫 2
+- [【簡易版】【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235402) — 在庫 1
 - [【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235403) — 在庫 2
 - [【PBS】NEEDY GIRL OVERDOSEN(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/235533) — 在庫 5
 - [【PBS】NEEDY GIRL OVERDOSE【カートン】](https://gurapan.jp/products/detail/235532) — 在庫 5
