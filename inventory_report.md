@@ -1,6 +1,6 @@
 # 追蹤商品清單
 
-**合計 150 件**，已知在庫共 1062 件
+**合計 154 件**，已知在庫共 1061 件
 
 > 由 GitHub Actions 自動更新；內容隨追蹤商品變動而變。
 
@@ -56,8 +56,13 @@
 - [予約 ヴァイスシュヴァルツ ブースターパック MyGO！！！！！ × Ave Mujica Vol.2 1BOX](https://www.manasource.net/product/192705) — 在庫 84
 - [予約 五等分の花嫁 カードゲーム ブースターパック vol.9 五等分の花嫁 1BOX(12パック)](https://www.manasource.net/product/153147) — 在庫 48
 
-## cardmax ct1849（每天）— 9 件
+## cardmax ct1849（每天）— 14 件
 
+- [【予約販売 1月29日発売予定】ブースターパック 魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242386/)
+- [【予約販売 1月22日発売予定】プレミアムブースター お兄ちゃんはおしまい！ BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242385/)
+- [【予約販売 1月15日発売予定】トライアルデッキ 「新日本プロレス：Forbidden Door」 BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242384/)
+- [【予約販売 1月15日発売予定】トライアルデッキ 「AEW：Forbidden Door」 BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242383/)
+- [【予約販売 1月15日発売予定】ブースターパック 新日本プロレス×AEW：Forbidden Door BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242382/)
 - [トライアルデッキ きんいろモザイク 15th Anniversary BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000193811/)
 - [トライアルデッキ 怪獣８号 BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000185672/)
 - [トライアルデッキ 負けヒロインが多すぎる！ BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000180669/)
@@ -68,7 +73,7 @@
 - [ブースターパック あやかしトライアングル BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000114082/)
 - [ブースターパック 幻日のヨハネ -SUNSHINE in the MIRROR- BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000114074/)
 
-## square-bushiroad 284（每天）— 90 件、在庫共 560
+## square-bushiroad 284（每天）— 89 件、在庫共 559
 
 - [ヴァイスシュヴァルツ Persona 30th Anniversary (1BOX・10パック入)(新品商品)](https://www.square-bushiroad.com/product/112101) — 在庫 15
 - [ヴァイスシュヴァルツ Persona 30th Anniversary (1カートン・12BOX入)(1BOXあたり4400円)(新品商品)](https://www.square-bushiroad.com/product/112102) — 在庫 7
@@ -97,7 +102,6 @@
 - [★SALE★ヴァイスシュヴァルツ ブルーアーカイブ The Animation(1カートン・24BOX入)(1BOXあたり3500円)(新品商品)](https://www.square-bushiroad.com/product/89786) — 在庫 3
 - [ヴァイスシュヴァルツ プレミアムブースター アイドルマスター シャイニーカラーズ(1BOX・6パック入)(新品商品)](https://www.square-bushiroad.com/product/86677) — 在庫 31
 - [ヴァイスシュヴァルツ MARVEL Vol.3 (MARVEL STUDIOS) (1BOX・12パック入)(新品商品)](https://www.square-bushiroad.com/product/87815) — 在庫 17
-- [★SALE★ヴァイスシュヴァルツ MARVEL Vol.3 (MARVEL STUDIOS) (1カートン・24BOX入)(1BOXあたり4000円)(新品商品)](https://www.square-bushiroad.com/product/87816) — 在庫 1
 - [ヴァイスシュヴァルツ 怪獣8号 トライアルデッキ(1個)(新品商品)](https://www.square-bushiroad.com/product/83846) — 在庫 11
 - [ヴァイスシュヴァルツ Summer Pockets REFLECTION BLUE Re:Edit(1BOX・12パック入)(新品商品)](https://www.square-bushiroad.com/product/83339) — 在庫 12
 - [ヴァイスシュヴァルツ Summer Pockets REFLECTION BLUE Re:Edit(1カートン・24BOX入)(1BOXあたり5280円)(新品商品)](https://www.square-bushiroad.com/product/83340) — 在庫 1
