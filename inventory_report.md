@@ -1,6 +1,6 @@
 # 追蹤商品清單
 
-**合計 154 件**，已知在庫共 1061 件
+**合計 153 件**，已知在庫共 1059 件
 
 > 由 GitHub Actions 自動更新；內容隨追蹤商品變動而變。
 
@@ -25,14 +25,14 @@
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『MyGO!!!!! × Ave Mujica Vol.2』(1BOX=10パック) (2702/26)](https://www.c-labo-online.jp/product/421983)
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『新日本プロレス×AEW：Forbidden Door』(1BOX=10パック) (2701/15)](https://www.c-labo-online.jp/product/412836)
 
-## gurapan 1081（每天）— 17 件、在庫共 76
+## gurapan 1081（每天）— 17 件、在庫共 74
 
 - [【再販】ブースターパック東方Project【カートン】](https://gurapan.jp/products/detail/214729) — 在庫 6
 - [【トライアルデッキ】東方Project【カートン】](https://gurapan.jp/products/detail/214730) — 在庫 1
-- [【簡易版】アズールレーン Vol.3RR以下4枚ずつセット](https://gurapan.jp/products/detail/228839) — 在庫 5
+- [【簡易版】アズールレーン Vol.3RR以下4枚ずつセット](https://gurapan.jp/products/detail/228839) — 在庫 4
 - [アズールレーン Vol.3RR以下4枚ずつセット](https://gurapan.jp/products/detail/228840) — 在庫 5
 - [【簡易版】【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット](https://gurapan.jp/products/detail/231378) — 在庫 3
-- [【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット](https://gurapan.jp/products/detail/231379) — 在庫 3
+- [【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット](https://gurapan.jp/products/detail/231379) — 在庫 2
 - [新日本プロレス×AEW：Forbidden Door【カートン】](https://gurapan.jp/products/detail/230475) — 在庫 13
 - [【簡易版】魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット](https://gurapan.jp/products/detail/231375) — 在庫 5
 - [魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット](https://gurapan.jp/products/detail/231376) — 在庫 2
@@ -56,9 +56,8 @@
 - [予約 ヴァイスシュヴァルツ ブースターパック MyGO！！！！！ × Ave Mujica Vol.2 1BOX](https://www.manasource.net/product/192705) — 在庫 84
 - [予約 五等分の花嫁 カードゲーム ブースターパック vol.9 五等分の花嫁 1BOX(12パック)](https://www.manasource.net/product/153147) — 在庫 48
 
-## cardmax ct1849（每天）— 14 件
+## cardmax ct1849（每天）— 13 件
 
-- [【予約販売 1月29日発売予定】ブースターパック 魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242386/)
 - [【予約販売 1月22日発売予定】プレミアムブースター お兄ちゃんはおしまい！ BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242385/)
 - [【予約販売 1月15日発売予定】トライアルデッキ 「新日本プロレス：Forbidden Door」 BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242384/)
 - [【予約販売 1月15日発売予定】トライアルデッキ 「AEW：Forbidden Door」 BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242383/)
