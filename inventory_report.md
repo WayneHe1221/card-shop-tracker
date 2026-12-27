@@ -1,6 +1,6 @@
 # 追蹤商品清單
 
-**合計 155 件**，已知在庫共 1084 件
+**合計 155 件**，已知在庫共 1057 件
 
 > 由 GitHub Actions 自動更新；內容隨追蹤商品變動而變。
 
@@ -47,16 +47,16 @@
 - [【PBS】NEEDY GIRL OVERDOSE【カートン】](https://gurapan.jp/products/detail/235532) — 在庫 5
 - [トライアルデッキ プリンセスコネクト！Re:Dive【カートン】](https://gurapan.jp/products/detail/236690) — 在庫 3
 
-## manasource 2268（每天）— 8 件、在庫共 261
+## manasource 2268（每天）— 8 件、在庫共 234
 
 - [予約 ヴァイスシュヴァルツロゼ ブースターパック ネコぱら セカイコネクト/ラブプロジェクト 1BOX](https://www.manasource.net/product/200936) — 在庫 20
 - [予約 EXパック第54弾「ロックマンX ロックマンエグゼ 流星のロックマン」（E54）1BOX](https://www.manasource.net/product/199685) — 在庫 5
 - [予約 スタートダッシュデッキ 第11弾「ロックマンエグゼ」（SD11）](https://www.manasource.net/product/199684) — 在庫 18
-- [予約 タカラトミー 名探偵コナン TCG CT-EXP01 Case-EX 01 PREMIUM MYSTERY BEST 1BOX](https://www.manasource.net/product/198506) — 在庫 27
+- [予約 タカラトミー 名探偵コナン TCG CT-EXP01 Case-EX 01 PREMIUM MYSTERY BEST 1BOX](https://www.manasource.net/product/198506) — 在庫 12
 - [予約 Z/X -Zillions of enemy X- ラスティニー・レクイエム（IG18） 1カートン(12BOX）カートンで購入がお得！？](https://www.manasource.net/product/196912) — 在庫 11
 - [予約 「Lycee Overture Ver.シルキーズプラス1.0」ブースターパック 1BOX(20パック）](https://www.manasource.net/product/150019) — 在庫 48
 - [予約 ヴァイスシュヴァルツ ブースターパック MyGO！！！！！ × Ave Mujica Vol.2 1BOX](https://www.manasource.net/product/192705) — 在庫 84
-- [予約 五等分の花嫁 カードゲーム ブースターパック vol.9 五等分の花嫁 1BOX(12パック)](https://www.manasource.net/product/153147) — 在庫 48
+- [予約 五等分の花嫁 カードゲーム ブースターパック vol.9 五等分の花嫁 1BOX(12パック)](https://www.manasource.net/product/153147) — 在庫 36
 
 ## cardmax ct1849（每天）— 13 件
 
