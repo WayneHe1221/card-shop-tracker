@@ -1,6 +1,6 @@
 # 追蹤商品清單
 
-**合計 154 件**，已知在庫共 1033 件
+**合計 154 件**，已知在庫共 1032 件
 
 > 由 GitHub Actions 自動更新；內容隨追蹤商品變動而變。
 
@@ -27,17 +27,17 @@
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『MyGO!!!!! × Ave Mujica Vol.2』(1BOX=10パック) (2702/26)](https://www.c-labo-online.jp/product/421983)
 - [【予約】(新品ボックス)ヴァイスシュヴァルツ ブースターパック 『新日本プロレス×AEW：Forbidden Door』(1BOX=10パック) (2701/15)](https://www.c-labo-online.jp/product/412836)
 
-## gurapan 1081（每天）— 18 件、在庫共 78
+## gurapan 1081（每天）— 19 件、在庫共 77
 
 - [【再販】ブースターパック東方Project【カートン】](https://gurapan.jp/products/detail/214729) — 在庫 5
 - [【トライアルデッキ】東方Project【カートン】](https://gurapan.jp/products/detail/214730) — 在庫 1
 - [【簡易版】【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット](https://gurapan.jp/products/detail/231378) — 在庫 3
 - [【TD付】新日本プロレス×AEW：Forbidden DoorRR以下4枚ずつセット](https://gurapan.jp/products/detail/231379) — 在庫 3
-- [新日本プロレス×AEW：Forbidden Door【カートン】](https://gurapan.jp/products/detail/230475) — 在庫 11
+- [新日本プロレス×AEW：Forbidden Door【カートン】](https://gurapan.jp/products/detail/230475) — 在庫 10
 - [【PBS】お兄ちゃんはおしまい！【カートン】](https://gurapan.jp/products/detail/230476) — 在庫 3
 - [【簡易版】魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット](https://gurapan.jp/products/detail/231375) — 在庫 4
 - [魔法少女リリカルなのは EXCEEDS Gun Blaze VengeanceRR以下4枚ずつセット](https://gurapan.jp/products/detail/231376) — 在庫 3
-- [【簡易版】魔法少女ノ魔女裁判RR以下4枚ずつセット](https://gurapan.jp/products/detail/234008) — 在庫 2
+- [【簡易版】魔法少女ノ魔女裁判RR以下4枚ずつセット](https://gurapan.jp/products/detail/234008) — 在庫 1
 - [【簡易版】MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234011) — 在庫 3
 - [MyGO!!!!! × Ave Mujica Vol.2RR以下4枚ずつセット](https://gurapan.jp/products/detail/234010) — 在庫 4
 - [MyGO!!!!! × Ave Mujica Vol.2【カートン】](https://gurapan.jp/products/detail/234009) — 在庫 10
@@ -46,6 +46,7 @@
 - [【TD付】楽園追放RR以下4枚ずつセット](https://gurapan.jp/products/detail/235403) — 在庫 3
 - [【PBS】NEEDY GIRL OVERDOSEN(ノーマル)4枚ずつセット](https://gurapan.jp/products/detail/235533) — 在庫 4
 - [【PBS】NEEDY GIRL OVERDOSE【カートン】](https://gurapan.jp/products/detail/235532) — 在庫 5
+- [ブースターパック プリンセスコネクト！Re:Dive【カートン】](https://gurapan.jp/products/detail/236689) — 在庫 1
 - [トライアルデッキ プリンセスコネクト！Re:Dive【カートン】](https://gurapan.jp/products/detail/236690) — 在庫 3
 
 ## manasource 2268（每天）— 6 件、在庫共 217
@@ -57,9 +58,8 @@
 - [予約 ヴァイスシュヴァルツ ブースターパック MyGO！！！！！ × Ave Mujica Vol.2 1BOX](https://www.manasource.net/product/192705) — 在庫 84
 - [予約 五等分の花嫁 カードゲーム ブースターパック vol.9 五等分の花嫁 1BOX(12パック)](https://www.manasource.net/product/153147) — 在庫 36
 
-## cardmax ct1849（每天）— 13 件
+## cardmax ct1849（每天）— 12 件
 
-- [【予約販売 1月22日発売予定】プレミアムブースター お兄ちゃんはおしまい！ BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242385/)
 - [【予約販売 1月15日発売予定】トライアルデッキ 「新日本プロレス：Forbidden Door」 BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242384/)
 - [【予約販売 1月15日発売予定】トライアルデッキ 「AEW：Forbidden Door」 BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242383/)
 - [【予約販売 1月15日発売予定】ブースターパック 新日本プロレス×AEW：Forbidden Door BOX【ヴァイスシュヴァルツ】](https://www.cardmax.jp/shopdetail/000000242382/)
